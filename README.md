@@ -1,12 +1,12 @@
-# Palette Lab
+# Palette Studio
 
 A small browser-based color studio for exploring palettes and taking them straight into a project.
 
 A project by Sandeep Sagar
 
-[Open Palette Lab](https://palette-lab.onrender.com/)
+[Open Palette Studio](https://palette-lab.onrender.com/)
 
-![Palette Lab desktop preview](docs/preview.png)
+![Palette Studio desktop preview](docs/preview.png)
 
 ## What it does
 

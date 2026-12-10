@@ -29,4 +29,4 @@ createServer(async (req, res) => {
     res.writeHead(500);
     res.end("Unable to load file");
   }
-}).listen(process.env.PORT || 3000, () => console.log("Palette Lab listening"));
+}).listen(process.env.PORT || 3000, () => console.log("Palette Studio listening"));

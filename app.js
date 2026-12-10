@@ -12,7 +12,7 @@ let colors = [...original],
   history = [],
   toastTimer;
 try {
-  const saved = JSON.parse(localStorage.getItem("palette-lab"));
+  const saved = JSON.parse(localStorage.getItem("palette-studio"));
   if (saved?.colors?.length === 5 && saved.colors.every(validHex)) {
     colors = saved.colors;
     if (saved.locked?.length === 5) locked = saved.locked.map(Boolean);
@@ -106,7 +106,7 @@ function render() {
   p.querySelector(".orbit div").style.borderColor = colors[2];
   updateContrast();
   try {
-    localStorage.setItem("palette-lab", JSON.stringify({ colors, locked }));
+    localStorage.setItem("palette-studio", JSON.stringify({ colors, locked }));
   } catch {
     /* Private mode can disable storage. */
   }
@@ -156,7 +156,7 @@ $("download").onclick = () => {
   );
   const a = document.createElement("a");
   a.href = url;
-  a.download = "palette-lab.css";
+  a.download = "palette-studio.css";
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
   toast("CSS file downloaded");
